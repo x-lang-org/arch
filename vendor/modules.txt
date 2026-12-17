@@ -1,0 +1,6 @@
+# github.com/ledongthuc/pdf v0.0.0-20250511090121-5959a4027728
+## explicit; go 1.24.1
+github.com/ledongthuc/pdf
+# rsc.io/pdf v0.1.1
+## explicit; go 1.22
+rsc.io/pdf
